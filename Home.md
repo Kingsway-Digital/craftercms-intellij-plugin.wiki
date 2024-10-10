@@ -16,6 +16,7 @@ As of creation (October 10, 2024) this is being developed by an InteliJ Plugin r
 * Pre-configured step-through debugging
 * freemarker scriting context awareness
 * groovy scripting context awareness
+* Figure out how to write this plugin in Java as opposed to Kotlin
 
 ## Second priority
 * Sync with "remote" crafter instance to allow working on projects outside the "sandbox" folder (affects step-through debugging)
